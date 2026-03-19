@@ -1,0 +1,4 @@
+interface:
+  display_name: "Telegram Remote Agent"
+  short_description: "Telegram command flows for approval-aware remote operations"
+  default_prompt: "Help me design or run a Telegram-based remote Codex workflow with status checks, approval-gated actions, and short operator replies."
